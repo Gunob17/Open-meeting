@@ -14,7 +14,7 @@
   "dependencies": {
     "@node-saml/node-saml": "^5.2.0",
     "@types/imapflow": "^1.0.189",
-    "@types/mailparser": "^3.9.0",
+    "@types/mailparser": "^3.10.0",
     "@types/zxcvbn": "^4.4.5",
     "bcryptjs": "^3.0.3",
     "better-sqlite3": "^12.11.1",
@@ -28,7 +28,7 @@
     "knex": "^3.3.0",
     "ldapts": "^9.3.6",
     "mailauth": "^4.13.3",
-    "mailparser": "^3.15.2",
+    "mailparser": "^3.15.4",
     "multer": "^2.5.0",
     "mysql2": "^3.23.1",
     "node-ical": "^0.27.7",
